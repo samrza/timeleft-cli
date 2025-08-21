@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timeleft-cli"
+version = "0.1.0"
+description = "Year progress CLI with panic mode and stoic quotes"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{name = "Your Name"}]
+license = {text = "MIT"}
+keywords = ["cli", "time", "productivity", "progress", "year"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+timeleft = "timeleft:main"
+
+[tool.setuptools]
+py-modules = ["timeleft"]
